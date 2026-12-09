@@ -1,6 +1,5 @@
 source 'https://rubygems.org'
 
-group :development do
-  gem 'jekyll', '~> 3.1'
-  gem 'kramdown', '~> 1.11'
-end
+  gem "jekyll", ">= 3.6.3"
+  gem "kramdown", ">= 2.3.0"
+

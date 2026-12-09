@@ -1,3 +1,6 @@
+# TODO: this is a legacy deployment mechanism and we should convert this to
+# a github pages action at some point
+
 exclude: [
     "README.md",
     "node_modules",
@@ -8,10 +11,8 @@ exclude: [
 repository: smart-on-fhir/smart-on-fhir.github.io
 
 
-#baseurl: "https://docs.smarthealthit.org/"
-#baseurl: "http://localhost:4000/"
 markdown: kramdown
-github_branch: master
+github_branch: main
 highlighter: rouge
 
 kramdown:

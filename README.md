@@ -11,10 +11,13 @@ This is the SMART technical documentation, hosted at
   request!
 
 
-## Build With Docker
+## Local build
 
-```
-docker run -it --rm -v "$PWD":/usr/src/app -p "4000:4000" starefossen/github-pages
-```
-
-And then open a browser to http://localhost:4000
+- Install [rbenv](https://github.com/rbenv/rbenv)
+- Install ruby 3.4.9 as a venv option: rbenv install 3.4.9
+- Clone this repo and get inside it
+- Create a venv with rbenv local 3.4.9
+- Run `gem install builder`
+- Run `builder install` to install dependencies
+- Run `bundle exec jekyll serve`
+- Open http://localhost:4000 in a browser
